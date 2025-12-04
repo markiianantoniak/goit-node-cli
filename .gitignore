@@ -1,0 +1,19 @@
+# Compiled
+*.elc
+*node_modules
+*package-lock.json
+*package.json
+# Packaging
+.cask/
+.eask/
+.eldev/
+.keg/
+
+# Built distribution
+dist/
+
+# Backup files
+*~
+
+# Undo-tree save-files
+*.~undo-tree
